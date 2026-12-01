@@ -19,6 +19,9 @@
   - [Extended the base model with intensity prediction, and ran experiments to find optimal class/loss weighting for handling negative-class imbalance](https://github.com/Marzieniaki/EEG-Intensity-Modeling-Loss-Weighting-Experiments)
   
 
+- <b>Hospital Readmissions Analytics (SQL star schema)</b>
+  - [SQL star-schema analysis of 30-day readmissions for 101,766 diabetic hospital visits, with documented cleaning, four business questions, and a dashboard](https://github.com/Marzieniaki/Hospital-Readmissions-Analytics)
+
 <h2>🔭 Currently</h2>
 
 - 🔭 I'm building from-scratch implementations of graph-transformer and GNN models for EEG-based signal analysis
@@ -28,11 +31,11 @@
 
 <h2>🛠️ Skills</h2>
 
-Python · PyTorch · scikit-learn · NumPy · pandas · MATLAB · Git · Linux · Transformers · Graph Neural Networks · CNNs · RNNs/LSTMs · Transfer Learning · EEG preprocessing · Feature extraction · Time-series modeling · BCI methods
+Python · SQL (SQLite) · PyTorch · scikit-learn · NumPy · pandas · MATLAB · Git · Linux · Transformers · Graph Neural Networks · CNNs · RNNs/LSTMs · Transfer Learning · EEG preprocessing · Feature extraction · Time-series modeling · BCI methods
 
 <h3>📚 Currently Learning</h3>
 
-SQL · Docker · Unit Testing · REST APIs (FastAPI/Flask) · Advanced Algorithms & Data Structures
+Docker · Unit Testing · REST APIs (FastAPI/Flask) · Advanced Algorithms & Data Structures
 
 <h2>🤳 Connect with me:</h2>
 

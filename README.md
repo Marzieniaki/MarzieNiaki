@@ -1,59 +1,80 @@
-<h1>Hi, I'm Marzie! <br/><a href="https://github.com/Marzieniaki">ML/DL Researcher</a>, <a href="https://www.linkedin.com/in/marzie-pouresmaeil-niaki-ba73561bb/">EEG & Affective Computing</a></h1>
+<h1 align="center">Marzieh Niaki</h1>
 
-<p>M.Sc. in Applied Computer Science (University of Winnipeg), researching subject-independent EEG emotion recognition with graph-transformer models. Interested in the intersection of machine learning and biomedical signal processing — building models that generalize across subjects and hold up outside the lab.</p>
+<p align="center">
+  <b>Data Scientist &nbsp;·&nbsp; Machine Learning Researcher &nbsp;·&nbsp; Healthcare &amp; Biomedical Data</b><br/>
+  M.Sc. Applied Computer Science, University of Winnipeg &nbsp;·&nbsp; Published in IEEE JBHI
+</p>
 
-<h2>🧠 Research & Publications</h2>
+<p align="center">
+  <a href="https://www.linkedin.com/in/marzie-pouresmaeil-niaki-ba73561bb/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:marzie.niaki.psn@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white"/></a>
+  <a href="https://doi.org/10.1109/JBHI.2025.3570187"><img alt="Publication" src="https://img.shields.io/badge/IEEE%20JBHI-2025-00629B?style=flat&logo=ieee&logoColor=white"/></a>
+</p>
 
-- <b>Bipartite Graph Adversarial Network for Subject-Independent Emotion Recognition</b>
-  - Published in <i>IEEE Journal of Biomedical and Health Informatics</i>, 2025 — [DOI: 10.1109/JBHI.2025.3570187](https://doi.org/10.1109/JBHI.2025.3570187)
-  - Poster, IEEE-EMBS International Conference on Biomedical and Health Informatics (BHI), 2025 (Atlanta, USA)
-- <b>EEG-Based Emotion and Intensity Recognition Using Bipartite Graph-Transformer Models</b>
-  - Accepted and presented as poster, <i>International Conference of the IEEE Engineering in Medicine and Biology Society</i> (EMBC), 2026 (Toronto, Canada)
+---
 
+## About Me
 
-<h2>👩‍💻 Projects</h2>
+I turn complex, messy data into clear, defensible answers. My work spans the full analytics workflow: designing relational data models and SQL pipelines, running statistical analyses that hold up to scrutiny, building and validating machine learning models, and presenting results in dashboards that decision-makers can use.
 
-- <b>EEG Emotion Recognition (Bipartite Graph-Transformer Architecture)</b>
-  - [Subject-independent EEG emotion recognition using a bipartite graph-transformer architecture](https://github.com/Marzieniaki/Subject-independent-EEG-emotion-recognition-using-a-bipartite-graph-transformer-architecture)
-- <b>EEG Intensity Modeling & Loss Weighting Experiments</b>
-  - [Extended the base model with intensity prediction, and ran experiments to find optimal class/loss weighting for handling negative-class imbalance](https://github.com/Marzieniaki/EEG-Intensity-Modeling-Loss-Weighting-Experiments)
-  
+My research on subject-independent EEG emotion recognition, using graph-transformer and domain-adversarial models, is published in the *IEEE Journal of Biomedical and Health Informatics*. Alongside the research, I build applied analytics projects on real-world healthcare data.
 
-- <b>Hospital Readmissions Analytics: SQL, Statistics & Machine Learning</b>
-  - [End-to-end analysis of 30-day readmissions across 101,766 diabetic inpatient visits: SQLite star schema, SQL business questions, adjusted logistic regression, a readmission risk model, an interactive dashboard, and automated validation of every result](https://github.com/Marzieniaki/Hospital-Readmissions-Analytics)
+**Open to:** Data Scientist, Data Analyst, and Machine Learning roles, particularly in healthcare, health tech, and research-driven teams.
 
+---
 
-<h2>🔭 Currently</h2>
+## Technical Skills
 
-- 🔭 I'm building from-scratch implementations of graph-transformer and GNN models for EEG-based signal analysis
-- 🌱 Sharpening my PyTorch skills and practicing algorithmic problem-solving
-- 👯 Open to collaborating on EEG/biosignal, affective computing, or graph-based ML projects
-- 💬 Ask me about EEG signal processing, graph neural networks, or subject-independent ML
+| Area | Skills |
+|---|---|
+| **Languages** | Python, SQL, MATLAB, JavaScript |
+| **SQL & Data Engineering** | SQLite, relational data modeling (star schema), ETL pipelines, CTEs, window functions (`RANK`, `ROW_NUMBER`, `SUM() OVER`), conditional aggregation, data cleaning, data validation and reconciliation |
+| **Statistics & Analytics** | pandas, NumPy, statsmodels, logistic regression, confounder adjustment, odds ratios and confidence intervals, exploratory data analysis |
+| **Machine Learning** | scikit-learn, model evaluation (cross-validation, ROC AUC), feature selection, class-imbalance handling, risk modeling |
+| **Deep Learning** | PyTorch, Graph Neural Networks, Transformers, domain adaptation (DANN), CNNs, RNNs/LSTMs, transfer learning |
+| **Visualization & Reporting** | matplotlib, Plotly, interactive dashboards, BI-ready datasets for Power BI and Tableau, technical documentation |
+| **Signal Processing** | EEG preprocessing, feature extraction, time-series modeling, brain-computer interface (BCI) methods |
+| **Tools & Practices** | Git, GitHub, Linux, automated testing of analysis results, reproducible pipelines |
 
-<h2>🛠️ Skills</h2>
+---
 
-Python · SQL (SQLite) · PyTorch · scikit-learn · NumPy · pandas · MATLAB · Git · Linux · Transformers · Graph Neural Networks · CNNs · RNNs/LSTMs · Transfer Learning · EEG preprocessing · Feature extraction · Time-series modeling · BCI methods
+## Featured Projects
 
-<h3>📚 Currently Learning</h3>
+### [Hospital Readmissions Analytics](https://github.com/Marzieniaki/Hospital-Readmissions-Analytics)
+`SQL` `Python` `statsmodels` `scikit-learn` `Plotly`
 
-Docker · Unit Testing · REST APIs (FastAPI/Flask) · Advanced Algorithms & Data Structures
+End-to-end analysis of 30-day readmissions across **101,766 diabetic inpatient visits**.
+- Designed a SQLite **star schema** and answered business questions with SQL (CTEs, window functions), reconciling every query to known totals.
+- Used **adjusted logistic regression** to show that an apparent risk factor (odds ratio 1.12) disappears once patient differences are accounted for (OR 1.00, 95% CI 0.96–1.05).
+- Built a readmission **risk model** (cross-validated ROC AUC 0.67) and showed that five features perform almost as well as all 44.
+- Delivered an **interactive dashboard** with filters, a Power BI/Tableau-ready dataset, and automated checks that rebuild the database and verify every result.
 
-<h2>🤳 Connect with me:</h2>
+### [Subject-Independent EEG Emotion Recognition](https://github.com/Marzieniaki/Subject-independent-EEG-emotion-recognition-using-a-bipartite-graph-transformer-architecture)
+`PyTorch` `Graph Neural Networks` `Transformers` `Domain Adaptation`
 
-[<img align="left" alt="Marzieh | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="Marzieh | Email" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" />][email]
+Implementation accompanying my IEEE JBHI (2025) paper. A Domain-Adversarial Neural Network (DANN) combined with bipartite graphs and transformers at both spatial and temporal levels, so the model generalizes to people it has never seen.
 
-<br/>
+### [EEG Intensity Modeling & Loss-Weighting Experiments](https://github.com/Marzieniaki/EEG-Intensity-Modeling-Loss-Weighting-Experiments)
+`PyTorch` `Experiment Design` `Class Imbalance`
 
-[linkedin]: https://www.linkedin.com/in/marzie-pouresmaeil-niaki-ba73561bb/
-[email]: mailto:marzie.niaki.psn@gmail.com
+Extended the base model to predict emotion intensity, and ran systematic experiments on class and loss weighting to handle negative-class imbalance.
 
-<!--
-**Marzieniaki/Marzieniaki** is a special repository because its README.md (this file) appears on your GitHub profile.
+---
 
-TO DO before publishing:
-- Replace Marzieniaki everywhere with your actual GitHub username
-- Replace YOUR-LINKEDIN-HANDLE with your real LinkedIn URL
-- Fill in YOUR-REPO-NAME links once your project repos exist
-- Add the third project once it's built
--->
+## Publications & Presentations
+
+- **Bipartite Graph Adversarial Network for Subject-Independent Emotion Recognition**
+  *IEEE Journal of Biomedical and Health Informatics*, 2025. [DOI: 10.1109/JBHI.2025.3570187](https://doi.org/10.1109/JBHI.2025.3570187)
+  Poster, IEEE-EMBS International Conference on Biomedical and Health Informatics (BHI), 2025, Atlanta, USA
+
+- **EEG-Based Emotion and Intensity Recognition Using Bipartite Graph-Transformer Models**
+  Poster, International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), 2026, Toronto, Canada
+
+---
+
+## Currently
+
+- Building from-scratch implementations of graph-transformer and GNN models for biosignal analysis
+- Strengthening production skills: Docker, REST APIs (FastAPI/Flask), and unit testing
+
+<p align="center"><i>Feel free to reach out on <a href="https://www.linkedin.com/in/marzie-pouresmaeil-niaki-ba73561bb/">LinkedIn</a> or by <a href="mailto:marzie.niaki.psn@gmail.com">email</a>.</i></p>

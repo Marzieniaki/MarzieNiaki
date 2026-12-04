@@ -21,7 +21,7 @@
 
 - <b>Hospital Readmissions Analytics: SQL, Statistics & Machine Learning</b>
   - [End-to-end analysis of 30-day readmissions across 101,766 diabetic inpatient visits: SQLite star schema, SQL business questions, adjusted logistic regression, a readmission risk model, an interactive dashboard, and automated validation of every result](https://github.com/Marzieniaki/Hospital-Readmissions-Analytics)
-  - Key finding: an apparent link between diabetes medicine changes and readmission disappears after adjusting for patient differences (odds ratio 1.12 → 1.00); prior admissions and discharge destination are the strongest risk signals
+
 
 <h2>🔭 Currently</h2>
 

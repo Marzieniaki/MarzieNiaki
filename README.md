@@ -19,8 +19,9 @@
   - [Extended the base model with intensity prediction, and ran experiments to find optimal class/loss weighting for handling negative-class imbalance](https://github.com/Marzieniaki/EEG-Intensity-Modeling-Loss-Weighting-Experiments)
   
 
-- <b>Hospital Readmissions Analytics (SQL star schema)</b>
-  - [SQL star-schema analysis of 30-day readmissions for 101,766 diabetic hospital visits, with documented cleaning, four business questions, and a dashboard](https://github.com/Marzieniaki/Hospital-Readmissions-Analytics)
+- <b>Hospital Readmissions Analytics: SQL, Statistics & Machine Learning</b>
+  - [End-to-end analysis of 30-day readmissions across 101,766 diabetic inpatient visits: SQLite star schema, SQL business questions, adjusted logistic regression, a readmission risk model, an interactive dashboard, and automated validation of every result](https://github.com/Marzieniaki/Hospital-Readmissions-Analytics)
+  - Key finding: an apparent link between diabetes medicine changes and readmission disappears after adjusting for patient differences (odds ratio 1.12 → 1.00); prior admissions and discharge destination are the strongest risk signals
 
 <h2>🔭 Currently</h2>
 
